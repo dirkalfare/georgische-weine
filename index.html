@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Georgiens Weinerbe | 8.000 Jahre Tradition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #5c161e; /* Weinrot */
+            --amber: #d99144;   /* Amber Wine Gold */
+            --bg: #fdfbf7;      /* Helles Beige/Papier */
+            --text: #2d2d2d;
+            --light-grey: #f4f4f4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Lato', sans-serif; line-height: 1.6; color: var(--text); background-color: var(--bg); }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--primary); }
+
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=2070') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 { color: white; font-size: 3.5rem; margin-bottom: 10px; }
+        .hero-content p { font-size: 1.5rem; font-style: italic; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+
+        section { margin-bottom: 100px; }
+
+        .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .qvevri-tag { color: var(--amber); font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+
+        .region-card {
+            background: white;
+            padding: 30px;
+            border-bottom: 4px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        .region-card:hover { transform: translateY(-5px); }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 30px; }
+        th { text-align: left; background: var(--primary); color: white; padding: 15px; }
+        td { padding: 15px; border-bottom: 1px solid #ddd; }
+
+        .modern-section { background: var(--light-grey); padding: 80px 0; }
+        
+        .badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            background: var(--amber);
+            color: white;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        footer { background: var(--primary); color: white; text-align: center; padding: 40px; }
+
+        @media (max-width: 768px) {
+            .intro-grid { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>Die Wiege des Weins</h1>
+            <p>8.000 Jahre georgische Weinbautradition</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="intro-grid">
+            <div>
+                <span class="qvevri-tag">UNESCO-Welterbe</span>
+                <h2>8.000 Jahre Kontinuität</h2>
+                <p>Georgien ist kein „Newcomer“, sondern das älteste Weinland der Welt. Archäologische Funde belegen eine ununterbrochene Tradition seit ca. 6.000 v. Chr. Während Europa kämpfte, blieben hier über 525 autochthone Rebsorten erhalten.</p>
+                <br>
+                <h3>Der Qvevri-Ausbau</h3>
+                <p>Ein riesiges, eiförmiges Tongefäß, im Boden vergraben. Trauben gären samt Schalen, Kernen und Stielen natürlich durch die Erdkühle. Das Ergebnis? <strong>Amber Wine</strong> – die Seele Georgiens.</p>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1562601579-599cd55bf30f?auto=format&fit=crop&q=80&w=1000" alt="Weinkeller" style="width: 100%; border-radius: 5px;">
+            </div>
+        </section>
+
+        <section>
+            <h2 style="text-align: center; margin-bottom: 40px;">Anbaugebiete & Terroir</h2>
+            <div class="grid-3">
+                <div class="region-card">
+                    <h3>Kachetien</h3>
+                    <p>Das Herz des Weinbaus (70%). Heiß & trocken.</p>
+                    <strong>Saperavi, Rkatsiteli</strong>
+                </div>
+                <div class="region-card">
+                    <h3>Kartlien</h3>
+                    <p>Klassische, elegante Weine & Schaumweine.</p>
+                    <strong>Chinuri, Goruli Mtsvane</strong>
+                </div>
+                <div class="region-card">
+                    <h3>Imeretien</h3>
+                    <p>Kühler, feuchter. Hohe Frische & Säure.</p>
+                    <strong>Tsolikouri, Tsitska</strong>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="modern-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Warum Georgien 2026?</h2>
+            <div class="grid-3">
+                <div>
+                    <span class="badge">Trend</span>
+                    <h4>Natural Wine Boom</h4>
+                    <p>Die Welt sucht Authentizität. Die Qvevri-Methode ist das ultimative "Low Intervention" Statement.</p>
+                </div>
+                <div>
+                    <span class="badge">Expertise</span>
+                    <h4>Orange Wine Goldstandard</h4>
+                    <p>Maischevergorene Weißweine sind hier kein Trend, sondern seit Jahrtausenden gelebte Perfektion.</p>
+                </div>
+                <div>
+                    <span class="badge">Qualität</span>
+                    <h4>Professionalisierung</h4>
+                    <p>Strenge neue Weinberg-Lizenzen garantieren heute Weltklasse-Niveau in jeder Flasche.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Den richtigen Wein finden</h2>
+            <div class="intro-grid">
+                <div style="background: white; padding: 30px; border: 1px solid #ddd;">
+                    <h3 style="color: #555;">Europäischer Ausbau</h3>
+                    <p>Ausbau in Edelstahl oder Barrique. Sauber, modern, fruchtbetont. Der perfekte Einstieg für Kenner klassischer Rebsorten.</p>
+                </div>
+                <div style="background: var(--amber); padding: 30px; color: white;">
+                    <h3 style="color: white;">Qvevri Ausbau</h3>
+                    <p>Das wahre Abenteuer. Würzig, komplex, mit Grip am Gaumen. Ideal zu kräftigen Speisen wie Lamm oder Walnuss-Gerichten.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="text-align: center; border-top: 1px solid #ddd; padding-top: 50px;">
+            <h3>Profi-Geheimnis: Saperavi</h3>
+            <p style="max-width: 700px; margin: 20px auto;">Die Saperavi-Traube ist eine Rarität: Eine „Teinturier“-Rebe, bei der auch das Fruchtfleisch rot ist. Das Ergebnis ist eine Farbe von unglaublicher Tiefe und ein Alterungspotenzial, das Weltklasse-Niveaus erreicht.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Weinprofi Georgien | Tradition trifft Moderne</p>
+    </footer>
+
+</body>
+</html>
